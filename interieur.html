@@ -21,6 +21,7 @@
       <label><input type="radio" name="mode" value="study" checked>Studeren</label>
       <label><input type="radio" name="mode" value="quiz">Quiz</label>
       <label><input type="radio" name="mode" value="list">Lijst</label>
+      <label><input type="radio" name="mode" value="test">Toets</label>
     </fieldset>
   </div>
   <ol class="deck">
@@ -42,6 +43,20 @@
     <li><button class="card" aria-pressed="false"><span class="q">Hoe reinig je een oven?</span><span class="a">Pyrolyse: de oven verbrandt het vuil tot as op ca. 500 °C. Katalyse: speciale wanden breken vet af tijdens het bakken. Manueel: afgekoeld, stekker uit, met soda of een ovenreiniger.</span></button></li>
     <li><button class="card" aria-pressed="false"><span class="q">Hoe gebruik je een oven zuinig?</span><span class="a">Alleen voorverwarmen als het recept het vraagt, de deur dicht houden, hetelucht gebruiken en de restwarmte benutten door de oven iets vroeger uit te zetten.</span></button></li>
   </ol>
+  <section class="test" aria-label="Toets">
+    <div id="t-run">
+      <p class="meta test-head"><span id="t-pos"></span><span id="t-score"></span></p>
+      <h2 id="t-q" tabindex="-1"></h2>
+      <ol class="options" id="t-opts"></ol>
+      <p id="t-status" role="status"></p>
+      <button class="btn primary" id="t-next" hidden>Volgende vraag</button>
+    </div>
+    <div id="t-done" hidden>
+      <p class="meta">Toets klaar</p>
+      <p id="t-final" tabindex="-1"></p>
+      <button class="btn primary" id="t-restart">Opnieuw</button>
+    </div>
+  </section>
   <button class="btn" id="show">Toon antwoord</button>
   <div class="controls">
     <button class="round" id="prev" aria-label="Vorige kaart"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
@@ -53,5 +68,6 @@
 <footer class="foot"><a href="privacy.html">Privacy</a><a href="terms.html">Voorwaarden</a></footer>
 <script src="cards.js"></script>
 <script src="timer.js"></script>
+<script src="quiz.js"></script>
 </body>
 </html>

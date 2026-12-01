@@ -46,7 +46,7 @@ $('#reset').addEventListener('click', () => {
 });
 items.forEach(li => li.addEventListener('click', () => mode() === 'study' && flip(card())));
 document.addEventListener('keydown', e => {
-  if (mode() === 'list' || e.target.closest('.modes')) return;
+  if (mode() === 'list' || mode() === 'test' || e.target.closest('.modes')) return;
   if (e.key === 'ArrowLeft') go(i - 1);
   if (e.key === 'ArrowRight') go(i + 1);
 });

@@ -21,6 +21,7 @@
       <label><input type="radio" name="mode" value="study" checked>Studeren</label>
       <label><input type="radio" name="mode" value="quiz">Quiz</label>
       <label><input type="radio" name="mode" value="list">Lijst</label>
+      <label><input type="radio" name="mode" value="test">Toets</label>
     </fieldset>
   </div>
   <ol class="deck">
@@ -48,6 +49,20 @@
     <li><button class="card" aria-pressed="false"><span class="q">Hoe is een nieuwjaarsbrief opgebouwd?</span><span class="a">Bovenaan plaats en datum.<br>Aanspreking: "Lieve meter,"<br>Inleiding: je nieuwjaarswensen.<br>Midden: bedanken voor het voorbije jaar en je goede voornemens.<br>Slot: wensen herhalen, groet en je naam.</span></button></li>
     <li><button class="card" aria-pressed="false"><span class="q">Hoe maak je een mindmap?</span><span class="a">Het onderwerp in het midden, hoofdtakken met kernwoorden errond, zijtakken voor details. Gebruik kernwoorden in plaats van zinnen, en kleuren of tekeningen om te ordenen.</span></button></li>
   </ol>
+  <section class="test" aria-label="Toets">
+    <div id="t-run">
+      <p class="meta test-head"><span id="t-pos"></span><span id="t-score"></span></p>
+      <h2 id="t-q" tabindex="-1"></h2>
+      <ol class="options" id="t-opts"></ol>
+      <p id="t-status" role="status"></p>
+      <button class="btn primary" id="t-next" hidden>Volgende vraag</button>
+    </div>
+    <div id="t-done" hidden>
+      <p class="meta">Toets klaar</p>
+      <p id="t-final" tabindex="-1"></p>
+      <button class="btn primary" id="t-restart">Opnieuw</button>
+    </div>
+  </section>
   <button class="btn" id="show">Toon antwoord</button>
   <div class="controls">
     <button class="round" id="prev" aria-label="Vorige kaart"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
@@ -59,5 +74,6 @@
 <footer class="foot"><a href="privacy.html">Privacy</a><a href="terms.html">Voorwaarden</a></footer>
 <script src="cards.js"></script>
 <script src="timer.js"></script>
+<script src="quiz.js"></script>
 </body>
 </html>
