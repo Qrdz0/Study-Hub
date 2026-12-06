@@ -6,6 +6,13 @@
   // pages with an exam bank get application questions, the rest are built from the cards
   const pool = exam ? [...exam.content.children] : cards;
   const LEN = Math.min(20, pool.length);
+  // explanation box, shown only after a wrong answer
+  const why = document.createElement('div');
+  why.className = 'why-box';
+  why.id = 't-why';
+  why.hidden = true;
+  why.innerHTML = '<p class="meta">Onthoud</p><p></p>';
+  status.after(why);
   let test, k, right, answer;
 
   const shuffle = arr => {
@@ -22,7 +29,7 @@
   // exam bank: the first option is correct
   const fromExam = li => {
     const options = [...li.querySelectorAll('li')];
-    return { q: li.querySelector('p').textContent, right: options[0], options };
+    return { q: li.querySelector('p').textContent, right: options[0], options, why: li.querySelector('.why')?.textContent };
   };
   // card: wrong options are picked from the answers that share the most words, so they look alike
   const fromCard = a => {
@@ -43,13 +50,16 @@
     return li;
   };
 
+  let item;
   const ask = () => {
-    const item = (exam ? fromExam : fromCard)(test[k]);
+    item = (exam ? fromExam : fromCard)(test[k]);
     pos.textContent = `Vraag ${k + 1} van ${LEN}`;
     score.textContent = `${right} juist`;
     question.textContent = item.q;
     opts.replaceChildren(...shuffle(item.options).map(el => option(el, item)));
     status.textContent = '';
+    why.hidden = true;
+    next.removeAttribute('aria-describedby');
     next.hidden = true;
     next.textContent = k === LEN - 1 ? 'Bekijk resultaat' : 'Volgende vraag';
     question.focus();
@@ -62,6 +72,11 @@
     else b.classList.add('wrong');
     score.textContent = `${right} juist`;
     status.textContent = b === answer ? 'Juist' : 'Fout, het juiste antwoord is groen gemarkeerd';
+    if (b !== answer && item.why) {
+      why.lastChild.textContent = item.why;
+      why.hidden = false;
+      next.setAttribute('aria-describedby', 't-why');
+    }
     next.hidden = false;
     next.focus();
   };
