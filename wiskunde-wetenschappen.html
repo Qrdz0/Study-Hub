@@ -47,6 +47,39 @@
     <li><button class="card" aria-pressed="false"><span class="q">Een kubusvormig aquarium heeft zijde 40 cm. Hoeveel liter past erin?</span><span class="a">Volume = z × z × z = 40 × 40 × 40 = 64.000 cm³ = 64 liter.<br>Eén glazen zijde: 40 × 40 = 1600 cm².<br>Oppervlakte kubus = 6 × z².</span></button></li>
   </ol>
   <section class="test" aria-label="Toets">
+    <!-- exam bank: the first option of each question is the correct one, quiz.js shuffles -->
+    <template id="exam">
+      <li><p>Van −6 °C naar 9 °C. Hoeveel graden stijgt de temperatuur?</p><ul><li>15 °C</li><li>3 °C</li><li>−15 °C</li><li>13 °C</li></ul></li>
+      <li><p>'s Avonds is het 4 °C, 's nachts −7 °C. Hoeveel graden daalt het?</p><ul><li>11 °C</li><li>3 °C</li><li>−3 °C</li><li>10 °C</li></ul></li>
+      <li><p>Van −9 °C naar −2 °C. Hoeveel graden stijgt de temperatuur?</p><ul><li>7 °C</li><li>11 °C</li><li>−7 °C</li><li>9 °C</li></ul></li>
+      <li><p>Een cirkel heeft een diameter van 18 cm. Hoe groot is de straal?</p><ul><li>9 cm</li><li>36 cm</li><li>18 cm</li><li>6 cm</li></ul></li>
+      <li><p>Bereken de omtrek van een cirkel met straal 5 cm (π = 3,14).</p><ul><li>31,4 cm</li><li>78,5 cm</li><li>15,7 cm</li><li>62,8 cm</li></ul></li>
+      <li><p>Bereken de oppervlakte van een cirkel met straal 10 cm (π = 3,14).</p><ul><li>314 cm²</li><li>62,8 cm²</li><li>31,4 cm²</li><li>628 cm²</li></ul></li>
+      <li><p>Bereken de oppervlakte van een cirkel met diameter 6 cm (π = 3,14).</p><ul><li>28,26 cm²</li><li>113,04 cm²</li><li>18,84 cm²</li><li>9,42 cm²</li></ul></li>
+      <li><p>Welk getal is een deler van 36?</p><ul><li>9</li><li>8</li><li>72</li><li>5</li></ul></li>
+      <li><p>Welk getal is een veelvoud van 7?</p><ul><li>63</li><li>27</li><li>17</li><li>1</li></ul></li>
+      <li><p>Welk getal is deelbaar door 5 maar niet door 10?</p><ul><li>85</li><li>90</li><li>58</li><li>100</li></ul></li>
+      <li><p>Welk getal is deelbaar door 2, 5 én 10?</p><ul><li>370</li><li>375</li><li>352</li><li>205</li></ul></li>
+      <li><p>Hoeveel is 2/5 van 60?</p><ul><li>24</li><li>12</li><li>30</li><li>150</li></ul></li>
+      <li><p>Vereenvoudig 18/24 zo ver mogelijk.</p><ul><li>3/4</li><li>9/12</li><li>2/3</li><li>6/8</li></ul></li>
+      <li><p>Reken uit: 2/3 + 1/6</p><ul><li>5/6</li><li>3/9</li><li>3/6</li><li>1/2</li></ul></li>
+      <li><p>Reken uit: 3/4 − 1/2</p><ul><li>1/4</li><li>2/2</li><li>1/2</li><li>3/8</li></ul></li>
+      <li><p>Schrijf 3/8 als kommagetal.</p><ul><li>0,375</li><li>0,38</li><li>3,8</li><li>0,83</li></ul></li>
+      <li><p>Hoeveel is 20% van 350?</p><ul><li>70</li><li>7</li><li>35</li><li>17,5</li></ul></li>
+      <li><p>Schrijf 60% als vereenvoudigde breuk.</p><ul><li>3/5</li><li>6/100</li><li>1/6</li><li>2/3</li></ul></li>
+      <li><p>Schoenen kosten €80 met 25% korting. Hoeveel betaal je?</p><ul><li>€60</li><li>€20</li><li>€55</li><li>€100</li></ul></li>
+      <li><p>Schaal 1 : 25.000. Hoe ver is 6 cm op de kaart in werkelijkheid?</p><ul><li>1,5 km</li><li>15 km</li><li>150 m</li><li>6 km</li></ul></li>
+      <li><p>Een vlo is getekend op schaal 20 : 1, de tekening is 4 cm. Hoe groot is de vlo?</p><ul><li>2 mm</li><li>80 cm</li><li>2 cm</li><li>0,8 mm</li></ul></li>
+      <li><p>Hoeveel liter is 3 dm³?</p><ul><li>3 liter</li><li>3000 liter</li><li>0,3 liter</li><li>30 liter</li></ul></li>
+      <li><p>Reken uit: 1,2 m³ + 300 dm³</p><ul><li>1,5 m³</li><li>301,2 m³</li><li>1,23 m³</li><li>4,2 m³</li></ul></li>
+      <li><p>Een balk is 6 cm lang, 4 cm breed en 2 cm hoog. Wat is het volume?</p><ul><li>48 cm³</li><li>12 cm³</li><li>88 cm³</li><li>24 cm³</li></ul></li>
+      <li><p>Een balk is 5 cm lang, 3 cm breed en 2 cm hoog. Wat is de oppervlakte?</p><ul><li>62 cm²</li><li>30 cm²</li><li>31 cm²</li><li>60 cm²</li></ul></li>
+      <li><p>Een kubusvormige doos heeft zijde 20 cm. Hoeveel liter past erin?</p><ul><li>8 liter</li><li>80 liter</li><li>0,8 liter</li><li>800 liter</li></ul></li>
+      <li><p>Wat is de oppervlakte van een kubus met zijde 3 cm?</p><ul><li>54 cm²</li><li>27 cm²</li><li>9 cm²</li><li>36 cm²</li></ul></li>
+      <li><p>In kubus ABCD-EFGH: hoe liggen de ribben AB en CG?</p><ul><li>Kruisend</li><li>Evenwijdig</li><li>Snijdend</li><li>Samenvallend</li></ul></li>
+      <li><p>In kubus ABCD-EFGH: hoe liggen de ribben AB en EF?</p><ul><li>Evenwijdig</li><li>Kruisend</li><li>Snijdend</li><li>Samenvallend</li></ul></li>
+      <li><p>In kubus ABCD-EFGH: hoe liggen de ribben AB en AE?</p><ul><li>Snijdend</li><li>Evenwijdig</li><li>Kruisend</li><li>Samenvallend</li></ul></li>
+    </template>
     <div id="t-run">
       <p class="meta test-head"><span id="t-pos"></span><span id="t-score"></span></p>
       <h2 id="t-q" tabindex="-1"></h2>
