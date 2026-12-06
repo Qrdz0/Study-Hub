@@ -26,7 +26,7 @@
   </div>
   <ol class="deck">
     <li><button class="card" aria-pressed="false"><span class="q">Hoe vraag je "Hoe zeg je ... in het Frans?"</span><span class="a" lang="fr">Comment dit-on « ... » en français ?</span></button></li>
-    <li><button class="card" aria-pressed="false"><span class="q">Hoe vraag je beleefd of de leerkracht iets wil herhalen?</span><span class="a"><span lang="fr">Vous pouvez répéter, s'il vous plaît ?</span><br>Aan een vriend: <span lang="fr">Tu peux répéter ?</span></span></button></li>
+    <li><button class="card" aria-pressed="false"><span class="q">Hoe vraag je beleefd of de leerkracht iets wil herhalen?</span><span class="a"><span lang="fr">Pouvez-vous répéter, s'il vous plaît ?</span> of <span lang="fr">Vous pouvez répéter ?</span><br>Aan een vriend: <span lang="fr">Tu peux répéter ?</span></span></button></li>
     <li><button class="card" aria-pressed="false"><span class="q">Hoe zeg je "Ik begrijp het niet" en "Ik weet het niet"?</span><span class="a" lang="fr">Je ne comprends pas.<br>Je ne sais pas.</span></button></li>
     <li><button class="card" aria-pressed="false"><span class="q">Welke klasuitdrukkingen gebruik je nog?</span><span class="a">Hoe schrijf je dat? <span lang="fr">Comment ça s'écrit ?</span><br>Wat betekent ...? <span lang="fr">Qu'est-ce que ça veut dire ?</span><br>Mag ik naar het toilet? <span lang="fr">Je peux aller aux toilettes ?</span><br>Kan u langzamer praten? <span lang="fr">Vous pouvez parler plus lentement ?</span></span></button></li>
     <li><button class="card" aria-pressed="false"><span class="q">Hoe stel je jezelf voor?</span><span class="a"><span lang="fr">Bonjour, je m'appelle Lina. J'ai 15 ans. J'habite en Belgique.</span><br>Mijn naam is ..., ik ben 15 jaar, ik woon in België.</span></button></li>
@@ -46,7 +46,7 @@
     <li><button class="card" aria-pressed="false"><span class="q">Schrijf 375 en 998 voluit</span><span class="a"><span lang="fr">trois cent soixante-quinze</span> (300 + 60 + 15)<br><span lang="fr">neuf cent quatre-vingt-dix-huit</span> (900 + 80 + 18)</span></button></li>
     <li><button class="card" aria-pressed="false"><span class="q">Welke hobby's maak je met faire?</span><span class="a"><span lang="fr">faire du sport</span> (sporten), <span lang="fr">faire du vélo</span> (fietsen), <span lang="fr">faire de la natation</span> (zwemmen), <span lang="fr">faire de la danse</span> (dansen), <span lang="fr">faire du shopping</span> (shoppen), <span lang="fr">faire de la cuisine</span> (koken)</span></button></li>
     <li><button class="card" aria-pressed="false"><span class="q">Wat is het verschil tussen jouer à en jouer de?</span><span class="a"><span lang="fr">Jouer à</span> + een sport of spel: <span lang="fr">jouer au foot, au tennis, aux jeux vidéo, aux cartes</span>.<br><span lang="fr">Jouer de</span> + een muziekinstrument: <span lang="fr">jouer de la guitare, du piano, de la batterie</span>.</span></button></li>
-    <li><button class="card" aria-pressed="false"><span class="q">Welke andere hobbywoorden ken je?</span><span class="a"><span lang="fr">lire</span> (lezen), <span lang="fr">écouter de la musique</span> (muziek luisteren), <span lang="fr">regarder des séries</span> (series kijken), <span lang="fr">nager</span> (zwemmen), <span lang="fr">dessiner</span> (tekenen), <span lang="fr">chanter</span> (zingen), <span lang="fr">sortir avec des amis</span> (uitgaan met vrienden)</span></button></li>
+    <li><button class="card" aria-pressed="false"><span class="q">Welke andere hobbywoorden ken je?</span><span class="a"><span lang="fr">lire</span> (lezen), <span lang="fr">écouter de la musique</span> (muziek luisteren), <span lang="fr">regarder des films, des séries</span> (films, series kijken), <span lang="fr">nager</span> (zwemmen), <span lang="fr">dessiner</span> (tekenen), <span lang="fr">chanter</span> (zingen), <span lang="fr">sortir avec des amis</span> (uitgaan met vrienden)</span></button></li>
     <li><button class="card" aria-pressed="false"><span class="q">Hoe zeg je wat je graag of niet graag doet?</span><span class="a"><span lang="fr">J'adore</span> (heel graag), <span lang="fr">j'aime</span> (graag), <span lang="fr">je n'aime pas</span> (niet graag), <span lang="fr">je déteste</span> (haat) + infinitief.<br><span lang="fr">J'aime jouer au foot. Je n'aime pas lire.</span></span></button></li>
     <li><button class="card" aria-pressed="false"><span class="q">Wat zijn de uitgangen van een werkwoord op -er?</span><span class="a">Stam + <span lang="fr">-e, -es, -e, -ons, -ez, -ent</span>.<br><span lang="fr">je parle, tu parles, il parle, nous parlons, vous parlez, ils parlent</span></span></button></li>
     <li><button class="card" aria-pressed="false"><span class="q">Hoe maak je de nous-vorm van een werkwoord op -er?</span><span class="a">Haal <span lang="fr">-er</span> weg en zet er <span lang="fr">-ons</span> achter.<br><span lang="fr">parler → nous parlons, jouer → nous jouons, aimer → nous aimons</span></span></button></li>
@@ -56,6 +56,45 @@
     <li><button class="card" aria-pressed="false"><span class="q">Hoe spreek je de letter g uit?</span><span class="a">g + e, i, y = zj-klank (zoals in "garage"): <span lang="fr">manger, girafe, gym</span><br>g + a, o, u = harde g (zoals in "goal"): <span lang="fr">gare, gomme, légume</span><br>gu + e, i = harde g: <span lang="fr">guitare, guerre</span></span></button></li>
   </ol>
   <section class="test" aria-label="Toets">
+    <!-- exam bank: the first option of each question is the correct one, quiz.js shuffles -->
+    <template id="exam">
+      <li><p>Vul aan: Nous ___ (manger) au restaurant.</p><ul lang="fr"><li>mangeons</li><li>mangons</li><li>mangez</li><li>mangent</li></ul></li>
+      <li><p>Vul aan: Nous ___ (commencer) la leçon.</p><ul lang="fr"><li>commençons</li><li>commencons</li><li>commenceons</li><li>commençez</li></ul></li>
+      <li><p>Welke zin is correct?</p><ul lang="fr"><li>Nous nageons à la piscine.</li><li>Nous nagons à la piscine.</li><li>Nous nageont à la piscine.</li><li>Nous nageez à la piscine.</li></ul></li>
+      <li><p>Welke zin is correct?</p><ul lang="fr"><li>Nous lançons le ballon.</li><li>Nous lancons le ballon.</li><li>Nous lanceons le ballon.</li><li>Nous lançon le ballon.</li></ul></li>
+      <li><p>Waarom schrijf je "nous mangeons" met een e?</p><ul><li>Zo blijft de g zacht, als zj.</li><li>Omdat manger een onregelmatig werkwoord is.</li><li>Omdat nous altijd -eons krijgt.</li><li>Zo klinkt de g hard, zoals in "gare".</li></ul></li>
+      <li><p>Vul aan: Vous ___ (parler) français ?</p><ul lang="fr"><li>parlez</li><li>parlons</li><li>parlé</li><li>parlent</li></ul></li>
+      <li><p>Welke zin is correct?</p><ul lang="fr"><li>Nous écoutons de la musique.</li><li>Nous écoutez de la musique.</li><li>Nous écoutont de la musique.</li><li>Nous écoutons à la musique.</li></ul></li>
+      <li><p>Vul aan: Vous ___ (être) en retard.</p><ul lang="fr"><li>êtes</li><li>etes</li><li>sommes</li><li>est</li></ul></li>
+      <li><p>Vul aan: Tu ___ (être) mon ami.</p><ul lang="fr"><li>es</li><li>est</li><li>et</li><li>êtes</li></ul></li>
+      <li><p>Welke zin is correct?</p><ul lang="fr"><li>Ils sont en classe.</li><li>Ils ont en classe.</li><li>Ils sommes en classe.</li><li>Ils est en classe.</li></ul></li>
+      <li><p>Vul aan: Ils ___ (avoir) un chien.</p><ul lang="fr"><li>ont</li><li>sont</li><li>on</li><li>avont</li></ul></li>
+      <li><p>Vul aan: Elle ___ (avoir) un vélo.</p><ul lang="fr"><li>a</li><li>à</li><li>est</li><li>as</li></ul></li>
+      <li><p>Vul aan: On ___ (avoir) cours de français.</p><ul lang="fr"><li>a</li><li>ont</li><li>avons</li><li>as</li></ul></li>
+      <li><p>Vul aan: ___ ai un frère.</p><ul lang="fr"><li>J'</li><li>Je</li><li>Il</li><li>Tu</li></ul></li>
+      <li><p>Kies het juiste voornaamwoord: ___ sommes en classe.</p><ul lang="fr"><li>Nous</li><li>Vous</li><li>Ils</li><li>On</li></ul></li>
+      <li><p>Je vraagt je leerkracht iets. Welke zin is correct?</p><ul lang="fr"><li>Vous avez un stylo, madame ?</li><li>Tu as un stylo, madame ?</li><li>Vous as un stylo, madame ?</li><li>Vous avez une stylo, madame ?</li></ul></li>
+      <li><p>Vertaal: Ik ben 15 jaar oud.</p><ul lang="fr"><li>J'ai 15 ans.</li><li>Je suis 15 ans.</li><li>Je ai 15 ans.</li><li>J'ai 15 an.</li></ul></li>
+      <li><p>Vertaal: Ik heet Sam.</p><ul lang="fr"><li>Je m'appelle Sam.</li><li>Je m'apelle Sam.</li><li>Je suis appelle Sam.</li><li>Je me appelle Sam.</li></ul></li>
+      <li><p>Vertaal: Ik woon in België.</p><ul lang="fr"><li>J'habite en Belgique.</li><li>J'habite à Belgique.</li><li>Je habite en Belgique.</li><li>J'habites en Belgique.</li></ul></li>
+      <li><p>Vertaal: Hoe zeg je "boek" in het Frans?</p><ul lang="fr"><li>Comment dit-on « boek » en français ?</li><li>Comment dis-on « boek » en français ?</li><li>Comme dit-on « boek » en français ?</li><li>Comment dit-on « boek » de français ?</li></ul></li>
+      <li><p>Vertaal: Kan u dat herhalen, alstublieft?</p><ul lang="fr"><li>Pouvez-vous répéter, s'il vous plaît ?</li><li>Pouvez-vous répéter, s'il te plaît ?</li><li>Pouvez-tu répéter, s'il vous plaît ?</li><li>Peux-vous répéter, s'il vous plaît ?</li></ul></li>
+      <li><p>Vertaal: Ik begrijp het niet.</p><ul lang="fr"><li>Je ne comprends pas.</li><li>Je ne comprend pas.</li><li>Je comprends ne pas.</li><li>Je n'comprends pas.</li></ul></li>
+      <li><p>Vertaal: Ik speel gitaar.</p><ul lang="fr"><li>Je joue de la guitare.</li><li>Je joue à la guitare.</li><li>Je joue la guitare.</li><li>Je jouer de la guitare.</li></ul></li>
+      <li><p>Vertaal: Ik speel voetbal.</p><ul lang="fr"><li>Je joue au foot.</li><li>Je joue du foot.</li><li>Je joue de foot.</li><li>Je joue à le foot.</li></ul></li>
+      <li><p>Vertaal: Ik kijk graag films.</p><ul lang="fr"><li>J'aime regarder des films.</li><li>J'aime regarde des films.</li><li>Je aime regarder des films.</li><li>J'aime regarder des film.</li></ul></li>
+      <li><p>Hoe schrijf je 70?</p><ul lang="fr"><li>soixante-dix</li><li>soixante et dix</li><li>sept-dix</li><li>soixante-onze</li></ul></li>
+      <li><p>Hoe schrijf je 71?</p><ul lang="fr"><li>soixante et onze</li><li>soixante-onze</li><li>soixante-dix-un</li><li>soixante et un</li></ul></li>
+      <li><p>Hoe schrijf je 80?</p><ul lang="fr"><li>quatre-vingts</li><li>quatre-vingt</li><li>quatres-vingts</li><li>quatre-vingt-dix</li></ul></li>
+      <li><p>Hoe schrijf je 91?</p><ul lang="fr"><li>quatre-vingt-onze</li><li>quatre-vingt-et-onze</li><li>quatre-vingts-onze</li><li>quatre-vingt-dix-un</li></ul></li>
+      <li><p>Hoe schrijf je 21?</p><ul lang="fr"><li>vingt et un</li><li>vingt-un</li><li>vingts et un</li><li>vint et un</li></ul></li>
+      <li><p>Hoe schrijf je 200?</p><ul lang="fr"><li>deux cents</li><li>deux cent</li><li>deux centes</li><li>deux centaines</li></ul></li>
+      <li><p>Hoe schrijf je 1000?</p><ul lang="fr"><li>mille</li><li>un mille</li><li>milles</li><li>mile</li></ul></li>
+      <li><p>Hoe schrijf je 375?</p><ul lang="fr"><li>trois cent soixante-quinze</li><li>trois cents soixante-quinze</li><li>trois cent soixante et quinze</li><li>trois cent soixante-cinq</li></ul></li>
+      <li><p>In welk woord klinkt de c als een s?</p><ul lang="fr"><li>cinéma</li><li>café</li><li>coca</li><li>culture</li></ul></li>
+      <li><p>In welk woord klinkt de g als zj?</p><ul lang="fr"><li>girafe</li><li>gare</li><li>gomme</li><li>guitare</li></ul></li>
+      <li><p>Welk woord is juist gespeld?</p><ul lang="fr"><li>garçon</li><li>garcon</li><li>garsson</li><li>garçone</li></ul></li>
+    </template>
     <div id="t-run">
       <p class="meta test-head"><span id="t-pos"></span><span id="t-score"></span></p>
       <h2 id="t-q" tabindex="-1"></h2>

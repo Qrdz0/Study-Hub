@@ -1,7 +1,10 @@
 {
-  const pool = [...document.querySelectorAll('.deck li')].map(li => ({ q: li.querySelector('.q'), a: li.querySelector('.a') }));
   const [run, done, pos, score, question, opts, status, next, final, restart] =
     ['#t-run', '#t-done', '#t-pos', '#t-score', '#t-q', '#t-opts', '#t-status', '#t-next', '#t-final', '#t-restart'].map(s => document.querySelector(s));
+  const exam = document.querySelector('#exam');
+  const cards = [...document.querySelectorAll('.deck .a')];
+  // pages with an exam bank get application questions, the rest are built from the cards
+  const pool = exam ? [...exam.content.children] : cards;
   const LEN = Math.min(20, pool.length);
   let test, k, right, answer;
 
@@ -13,23 +16,39 @@
     return arr;
   };
 
-  const option = card => {
+  const words = el => new Set(el.textContent.toLowerCase().match(/\p{L}{4,}/gu) || []);
+  const overlap = (a, b) => { let n = 0; for (const w of a) if (b.has(w)) n++; return n / (a.size + b.size - n || 1); };
+
+  // exam bank: the first option is correct
+  const fromExam = li => {
+    const options = [...li.querySelectorAll('li')];
+    return { q: li.querySelector('p').textContent, right: options[0], options };
+  };
+  // card: wrong options are picked from the answers that share the most words, so they look alike
+  const fromCard = a => {
+    const w = words(a);
+    const near = cards.filter(c => c !== a).map(c => [c, overlap(w, words(c))]).sort((x, y) => y[1] - x[1]).slice(0, 5).map(([c]) => c);
+    return { q: a.previousElementSibling.textContent, right: a, options: [a, ...shuffle(near).slice(0, 3)] };
+  };
+
+  const option = (el, item) => {
     const li = document.createElement('li');
     const b = document.createElement('button');
     b.className = 'option';
-    b.append(...card.a.cloneNode(true).childNodes);
+    b.lang = el.closest('[lang]')?.lang || '';
+    b.append(...el.cloneNode(true).childNodes);
     b.addEventListener('click', () => pick(b));
-    if (card === test[k]) answer = b;
+    if (el === item.right) answer = b;
     li.append(b);
     return li;
   };
 
   const ask = () => {
-    const card = test[k];
+    const item = (exam ? fromExam : fromCard)(test[k]);
     pos.textContent = `Vraag ${k + 1} van ${LEN}`;
     score.textContent = `${right} juist`;
-    question.textContent = card.q.textContent;
-    opts.replaceChildren(...shuffle([card, ...shuffle(pool.filter(c => c !== card)).slice(0, 3)]).map(option));
+    question.textContent = item.q;
+    opts.replaceChildren(...shuffle(item.options).map(el => option(el, item)));
     status.textContent = '';
     next.hidden = true;
     next.textContent = k === LEN - 1 ? 'Bekijk resultaat' : 'Volgende vraag';

@@ -217,6 +217,6 @@ body:not([data-mode="test"]) .test, [data-mode="test"] :is(.deck, .controls, #re
 .option.right::before { content: "Juist antwoord"; color: var(--ok); }
 .option.wrong::before { content: "Jouw antwoord"; color: var(--bad); }
 #t-status { min-height: 1.5em; margin-top: var(--s4); color: var(--text-2); }
-#t-next, #t-restart { display: block; min-width: 176px; margin: var(--s4) auto 0; }
+#t-next:not([hidden]), #t-restart { display: block; min-width: 176px; margin: var(--s4) auto 0; }
 #t-done { padding: var(--s7) 0; text-align: center; }
 #t-final { font: 500 clamp(1.75rem, 7vw, 2.5rem)/1.2 var(--serif); }
