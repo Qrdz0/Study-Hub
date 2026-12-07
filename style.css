@@ -127,11 +127,12 @@ progress::-webkit-progress-bar { background: var(--raised); }
 progress::-webkit-progress-value { background: var(--c); }
 progress::-moz-progress-bar { background: var(--c); }
 .modes { display: flex; margin-left: auto; padding: 0; border: 1px solid var(--line-2); border-radius: var(--r-sm); background: var(--surface); overflow: hidden; }
-.modes label { position: relative; display: grid; place-items: center; min-height: 44px; padding: 0 var(--s4); color: var(--muted); font-size: .9375rem; cursor: pointer; transition: background-color .15s var(--ease), color .15s var(--ease); }
+.modes label { position: relative; display: grid; place-items: center; min-width: 44px; min-height: 44px; padding: 0 var(--s2); color: var(--muted); font-size: .875rem; cursor: pointer; transition: background-color .15s var(--ease), color .15s var(--ease); }
 .modes label + label { border-left: 1px solid var(--line); }
 .modes input { position: absolute; opacity: 0; pointer-events: none; }
 .modes label:has(:checked) { background: var(--raised); color: var(--text); }
 .modes label:has(:focus-visible) { outline: 2px solid var(--text); outline-offset: -2px; }
+@media (min-width: 768px) { .modes label { padding: 0 var(--s4); font-size: .9375rem; } }
 
 .deck { counter-reset: n; }
 .deck li { counter-increment: n; perspective: 1200px; }
@@ -203,6 +204,10 @@ body:not([data-mode="quiz"]) #show { display: none; }
 .foot [aria-current="page"] { color: var(--text-2); }
 
 body:not([data-mode="test"]) .test, [data-mode="test"] :is(.deck, .controls, #reset, progress) { display: none; }
+body:not([data-mode="info"]) .info, [data-mode="info"] :is(.deck, .controls, #reset, #show, progress) { display: none; }
+.info ul { margin-top: var(--s2); padding-left: var(--s5); list-style: disc; }
+.info li + li { margin-top: var(--s1); }
+.info strong { color: var(--text); font-weight: 600; }
 .test { max-width: 640px; margin-inline: auto; }
 .test-head { display: flex; justify-content: space-between; gap: var(--s4); }
 .test h2 { margin: var(--s4) 0 var(--s5); font-size: clamp(1.375rem, 5vw, 1.75rem); line-height: 1.3; scroll-margin-top: 80px; }

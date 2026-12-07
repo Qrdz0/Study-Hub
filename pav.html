@@ -14,7 +14,7 @@
   <h1>PAV</h1>
 </header>
 <main>
-  <p class="meta">Examen di 8 december · 23 kaarten</p>
+  <p class="meta">Examen di 8 december · 35 kaarten</p>
   <div class="tools">
     <progress id="bar" aria-label="Voortgang"></progress>
     <fieldset class="modes" aria-label="Modus">
@@ -22,6 +22,7 @@
       <label><input type="radio" name="mode" value="quiz">Quiz</label>
       <label><input type="radio" name="mode" value="list">Lijst</label>
       <label><input type="radio" name="mode" value="test">Toets</label>
+      <label><input type="radio" name="mode" value="info">Examen</label>
     </fieldset>
   </div>
   <ol class="deck">
@@ -38,7 +39,7 @@
     <li><button class="card" aria-pressed="false"><span class="q">Hoe verschilt Kerstmis vroeger en nu?</span><span class="a">Vroeger: vooral religieus (de geboorte van Jezus, de nachtmis), sober, met familie, eenvoudige of zelfgemaakte cadeaus.<br>Nu: minder religieus en meer commercieel: veel cadeaus, reclame, kerstmarkten, de kerstman en foto's op sociale media.</span></button></li>
     <li><button class="card" aria-pressed="false"><span class="q">Welke moderne invloeden veranderen feestdagen?</span><span class="a">Sociale media: feesten worden gedeeld en trends verspreiden snel.<br>Internet: online cadeaus kopen, digitale wenskaarten.<br>Commercialisering: winkels maken van een feest een verkoopmoment.<br>Secularisering: de religieuze betekenis wordt kleiner.<br>Globalisering: feesten uit andere landen komen naar hier, zoals Halloween en Black Friday.</span></button></li>
     <li><button class="card" aria-pressed="false"><span class="q">Hoe zoek je een actuele gebeurtenis op de kaart?</span><span class="a">Zoek de plaats of het land in het register van je atlas. Daar staan het kaartnummer en de coördinaten (letter en cijfer). Zoek het op de kaart en benoem het werelddeel en de windrichting ten opzichte van België.</span></button></li>
-    <li><button class="card" aria-pressed="false"><span class="q">Wat is het verschil tussen een continent en een wereldregio?</span><span class="a">Continent: een groot, aaneengesloten stuk land, zoals Europa, Azië, Afrika, Noord-Amerika, Zuid-Amerika, Oceanië en Antarctica.<br>Wereldregio: een groep landen met gemeenschappelijke kenmerken (cultuur, economie, ligging), zoals het Midden-Oosten of Latijns-Amerika. Een wereldregio kan over de grens van een continent gaan.</span></button></li>
+    <li><button class="card" aria-pressed="false"><span class="q">Wat is het verschil tussen een continent en een wereldregio?</span><span class="a">Continent: een groot, aaneengesloten stuk land, zoals Afrika, Antarctica of Eurazië.<br>Wereldregio: een groep landen met gemeenschappelijke kenmerken (cultuur, economie, ligging), zoals het Midden-Oosten of Latijns-Amerika. Een wereldregio kan over de grens van een continent gaan.</span></button></li>
     <li><button class="card" aria-pressed="false"><span class="q">Wat is een voedselkilometer en hoe bereken je het?</span><span class="a">De afstand die voedsel aflegt van waar het groeit of gemaakt wordt tot op je bord.<br>Meet de afstand op de kaart en reken om met de schaal, of gebruik een routeplanner. Sorteer daarna van verst naar dichtst.</span></button></li>
     <li><button class="card" aria-pressed="false"><span class="q">Waarom zijn veel voedselkilometers slecht?</span><span class="a">Transport per vliegtuig, schip en vrachtwagen stoot CO₂ uit en draagt bij aan de opwarming van de aarde. Het is niet duurzaam. Geïmporteerd veevoer zoals soja leidt ook tot ontbossing, bijvoorbeeld in de Amazone.</span></button></li>
     <li><button class="card" aria-pressed="false"><span class="q">Wat zijn de negatieve gevolgen van vleesproductie?</span><span class="a">Herkauwers stoten methaangas uit, een sterk broeikasgas. Mest vervuilt bodem en water. Er is veel land en water nodig, en bossen worden gekapt voor weiden en veevoer. Samen draagt dit bij aan de opwarming van de aarde.</span></button></li>
@@ -48,7 +49,51 @@
     <li><button class="card" aria-pressed="false"><span class="q">Wat is CO₂?</span><span class="a">Koolstofdioxide: een broeikasgas dat vrijkomt bij het verbranden van fossiele brandstoffen, zoals in auto's, vliegtuigen en verwarming. Het houdt warmte vast in de atmosfeer. Bomen nemen CO₂ op.</span></button></li>
     <li><button class="card" aria-pressed="false"><span class="q">Wat is ontbossing?</span><span class="a">Het op grote schaal kappen van bossen, bijvoorbeeld in de Amazone, om plaats te maken voor landbouw, weiden of soja voor veevoer. Minder bomen betekent minder CO₂ dat wordt opgenomen en minder biodiversiteit.</span></button></li>
     <li><button class="card" aria-pressed="false"><span class="q">Wat zijn herkauwers en wat is methaangas?</span><span class="a">Herkauwers: dieren met meerdere magen die hun voedsel herkauwen, zoals koeien, schapen en geiten.<br>Methaangas: een broeikasgas dat herkauwers vooral uitboeren bij de vertering. Het houdt ongeveer 25 keer meer warmte vast dan CO₂.</span></button></li>
+    <li><button class="card" aria-pressed="false"><span class="q">Wat is het verschil tussen een werelddeel en een continent?</span><span class="a">Continent: een groot, aaneengesloten stuk land (natuurlijke indeling). Europa en Azië vormen samen één continent, Eurazië.<br>Werelddeel: een continent samen met de eilanden die erbij horen, verdeeld volgens cultuur en geschiedenis. Europa en Azië zijn twee werelddelen. Oceanië is een werelddeel, Australië het continent.</span></button></li>
+    <li><button class="card" aria-pressed="false"><span class="q">In welk werelddeel liggen deze landen?</span><span class="a">Spanje → Europa<br>Japan, China, India → Azië<br>Egypte, Kenia, Marokko → Afrika<br>Canada, Mexico → Noord-Amerika<br>Brazilië, Peru → Zuid-Amerika<br>Australië, Nieuw-Zeeland → Oceanië</span></button></li>
+    <li><button class="card" aria-pressed="false"><span class="q">Hoe analyseer je een kaart?</span><span class="a">Lees eerst de titel: waarover gaat de kaart?<br>Bekijk de legende: wat betekenen de kleuren en symbolen?<br>Gebruik de schaal om afstanden te berekenen.<br>Beantwoord dan de vraag, bijvoorbeeld: in welke landen viert men Kerstmis op 25 december?</span></button></li>
+    <li><button class="card" aria-pressed="false"><span class="q">Hoe situeer je een mythologische figuur op de tijdlijn?</span><span class="a">Kijk in de bron wanneer het verhaal verteld of afgebeeld werd, bijvoorbeeld een Griekse vaas uit 500 v.C. Griekse en Romeinse goden en helden zoals Zeus, Hercules en Jupiter horen bij de Oudheid.</span></button></li>
+    <li><button class="card" aria-pressed="false"><span class="q">Hoe verschilt voeding vroeger en nu?</span><span class="a">Vroeger: zelf verbouwd of lokaal, seizoensgebonden, weinig keuze, veel tijd om te koken, conserveren door drogen, zouten en inmaken.<br>Nu: supermarkt, alles het hele jaar door, voedsel van over de hele wereld, gemaksvoeding en fastfood, koelkast en diepvries.</span></button></li>
+    <li><button class="card" aria-pressed="false"><span class="q">Woordenschat: voedselverzamelaars, landbouw, verbouwen, gewas, veld of akker</span><span class="a">Voedselverzamelaars: mensen die rondtrekken en jagen en planten, noten en bessen zoeken.<br>Landbouw: planten telen op vaste grond.<br>Verbouwen: planten zaaien, laten groeien en oogsten.<br>Gewas: een plant die je verbouwt, zoals tarwe of aardappelen.<br>Veld of akker: het stuk grond waarop je gewassen verbouwt.</span></button></li>
+    <li><button class="card" aria-pressed="false"><span class="q">Woordenschat: conserveren, gemaksvoeding, 3D-voeding</span><span class="a">Conserveren: voedsel langer houdbaar maken, bijvoorbeeld door drogen, zouten, inblikken, koelen of invriezen.<br>Gemaksvoeding: voedsel dat al (bijna) klaar is, zoals een kant-en-klare maaltijd.<br>3D-voeding: voedsel dat een 3D-printer laag per laag maakt.</span></button></li>
+    <li><button class="card" aria-pressed="false"><span class="q">Wat is het verschil tussen een geschreven en een ongeschreven bron?</span><span class="a">Geschreven bron: bevat tekst, zoals een brief, dagboek, krant of wet.<br>Ongeschreven bron: zonder tekst, zoals een voorwerp, gebouw, foto, schilderij of een mondeling verhaal.</span></button></li>
+    <li><button class="card" aria-pressed="false"><span class="q">Woordenschat: type bron, auteur of maker, tijdstip, locatie, doel, standpunt</span><span class="a">Type bron: wat voor bron het is (tekst, beeld, voorwerp).<br>Auteur of maker: wie de bron maakte.<br>Tijdstip: wanneer de bron gemaakt werd.<br>Locatie: waar de bron gemaakt werd.<br>Doel: waarom de bron gemaakt werd.<br>Standpunt: de mening of kijk van de maker.</span></button></li>
+    <li><button class="card" aria-pressed="false"><span class="q">Woordenschat: oorsprong, afstand, schaal</span><span class="a">Oorsprong: waar een product vandaan komt.<br>Afstand: hoe ver twee plaatsen uit elkaar liggen.<br>Schaal: hoeveel keer de werkelijkheid verkleind is. Bij 1 cm = 500 km is 4 cm op de kaart 2000 km in het echt.</span></button></li>
+    <li><button class="card" aria-pressed="false"><span class="q">Woordenschat: veeteelt, rund, veevoer, uitstoot, vervuiling, milieu, opwarming van de aarde, planeet</span><span class="a">Veeteelt: dieren kweken voor vlees, melk of eieren.<br>Rund: een koe, stier of kalf.<br>Veevoer: voedsel voor dieren, zoals soja.<br>Uitstoot: gassen die vrijkomen, zoals CO₂ en methaan.<br>Vervuiling: schadelijke stoffen in lucht, water of bodem.<br>Milieu: de natuur en de omgeving waarin we leven.<br>Opwarming van de aarde: de temperatuur stijgt door broeikasgassen.<br>Planeet: een hemellichaam dat rond een ster draait, zoals de aarde.</span></button></li>
+    <li><button class="card" aria-pressed="false"><span class="q">Woordenschat: samenleving, voor- en nadelen, positieve en negatieve gevolgen</span><span class="a">Samenleving: alle mensen die samen in een land of gebied leven, met hun regels en gewoonten.<br>Voor- en nadelen: wat goed en wat slecht is aan iets.<br>Positieve en negatieve gevolgen: wat er goed of slecht gebeurt door iets, bijvoorbeeld ontbossing heeft als negatief gevolg meer CO₂.</span></button></li>
   </ol>
+  <section class="info prose" aria-label="Examen">
+    <h2>Examen</h2>
+    <p><strong>Wanneer:</strong> dinsdag 8 december om 08:40.</p>
+    <p><strong>Meebrengen:</strong> je laptop, 100% opgeladen (een oplader is niet toegelaten), en 1 balpen voor je naam en handtekening.</p>
+    <p><strong>Vak:</strong> historisch en ruimtelijk bewustzijn, 2 lesuren per week.</p>
+    <h2>Studeren uit</h2>
+    <ul>
+      <li>Bundels: instapthema actualiteit, Hapklaar en feestdagen (ook op Smartschool)</li>
+      <li>PowerPoints (Smartschool)</li>
+      <li>Toetsen en oefeningen op Bookwidgets</li>
+      <li>Boekje Doel.PAV: Hapklaar opdracht 6 (p. 26–29) en de extra bundel</li>
+      <li>Online cursus thema Hapklaar</li>
+    </ul>
+    <h2>Thema Actualiteit</h2>
+    <p>Historisch: een tijdlijn opmaken of aanvullen, ook met waar/niet waar; mythe of folklore herkennen op een afbeelding en uitleggen waarom; krantenkoppen in de tijd plaatsen (mammoet → Prehistorie, kerken → Middeleeuwen); mythologische figuren op de tijdlijn situeren met bronnen; het belang van historische plaatsen vroeger en nu vergelijken, zoals de Olympus.</p>
+    <p>Ruimtelijk: actualiteitsberichten op de kaart situeren; het werelddeel bij een land benoemen; het verschil tussen werelddeel en continent.</p>
+    <h2>Thema Hapklaar</h2>
+    <p>Historisch: voeding vroeger en nu vergelijken; voedsel(r)evoluties uit een tekst halen en op de tijdlijn zetten; bronnen analyseren: primair of secundair, soort, doel, tijd, plaats, objectief of subjectief.</p>
+    <p>Ruimtelijk: voedselkilometers afleiden en rangschikken van verst naar dichtst; uitleggen waarom ze slecht zijn; duurzaamheid nagaan met bronnen; de impact van voedselproductie en CO₂-uitstoot uitleggen; oorzaak en gevolg van ontbossing door veevoer; de nadelen van vleesproductie.</p>
+    <h2>Thema Feestdagen</h2>
+    <p>Historisch: feesten op de tijdlijn plaatsen met bronnen; de Dag van de Arbeid chronologisch ordenen; Kerstmis vroeger en nu vergelijken; invloeden benoemen: sociale media, internet, technologie, vrijetijdsbesteding, commercialisering, secularisering, globalisering; een feestdag als bron analyseren.</p>
+    <p>Ruimtelijk: feesten wereldwijd op de kaart plaatsen met de atlas; kaarten analyseren met de legende (Kerstmis in Europa, Dag van de Arbeid in de wereld); waarom de aarde in tijdzones verdeeld is; waar het eerste Nieuwjaar valt, met de tijdzonekaart.</p>
+    <h2>Woordenschat</h2>
+    <p>Op het examen wordt een woord dat je in de les zag niet uitgelegd. Ken dus de woordenschatlijst van Hapklaar en de bundels. Alle woorden staan als kaart in dit vak.</p>
+    <h2>Studietips</h2>
+    <ul>
+      <li>Bekijk je bundels.</li>
+      <li>Maak de oefeningen opnieuw.</li>
+      <li>Bekijk je toetsen.</li>
+      <li>Doe hier de Toets tot je bijna alles juist hebt.</li>
+    </ul>
+  </section>
   <section class="test" aria-label="Toets">
     <!-- exam bank: the first option of each question is the correct one, quiz.js shuffles -->
     <template id="exam">
@@ -73,7 +118,7 @@
       <li><p>Mensen gaan van jagen en verzamelen naar landbouw. In welke periode?</p><ul><li>Prehistorie</li><li>Oudheid</li><li>Middeleeuwen</li><li>Nieuwe Tijd</li></ul><p class="why">De overgang naar landbouw gebeurde in de Prehistorie.</p></li>
       <li><p>Hoe vind je een stad snel in je atlas?</p><ul><li>Via het register: kaartnummer en coördinaten.</li><li>Via de legende van de kaart.</li><li>Via de schaalbalk.</li><li>Door alle kaarten door te bladeren.</li></ul><p class="why">Het register geeft het kaartnummer en de coördinaten.</p></li>
       <li><p>Het Midden-Oosten is ...</p><ul><li>Een wereldregio</li><li>Een continent</li><li>Een land</li><li>Een tijdzone</li></ul><p class="why">Een wereldregio is een groep landen met gemeenschappelijke kenmerken.</p></li>
-      <li><p>Welke is een continent?</p><ul><li>Oceanië</li><li>Het Midden-Oosten</li><li>Latijns-Amerika</li><li>De Europese Unie</li></ul><p class="why">Oceanië is een continent. Het Midden-Oosten en Latijns-Amerika zijn wereldregio's.</p></li>
+      <li><p>Welke is een werelddeel?</p><ul><li>Oceanië</li><li>Het Midden-Oosten</li><li>Latijns-Amerika</li><li>De Europese Unie</li></ul><p class="why">Oceanië is een werelddeel. Het Midden-Oosten en Latijns-Amerika zijn wereldregio's, de EU is een samenwerking van landen.</p></li>
       <li><p>Hoeveel lengtegraden is één tijdzone breed?</p><ul><li>15°</li><li>24°</li><li>30°</li><li>12°</li></ul><p class="why">360° : 24 uur = 15° per tijdzone.</p></li>
       <li><p>Waar wordt Nieuwjaar als eerste gevierd?</p><ul><li>Kiritimati (Kiribati)</li><li>Nieuw-Zeeland</li><li>Australië</li><li>Japan</li></ul><p class="why">Kiritimati ligt in UTC+14, vlak bij de datumgrens.</p></li>
       <li><p>In welke tijdzone zit België in de winter?</p><ul><li>UTC+1</li><li>UTC</li><li>UTC+2</li><li>UTC−1</li></ul><p class="why">België zit in de winter op UTC+1.</p></li>
@@ -82,6 +127,24 @@
       <li><p>Hoeveel meer warmte houdt methaan vast dan CO₂?</p><ul><li>Ongeveer 25 keer</li><li>Ongeveer 2 keer</li><li>Ongeveer 100 keer</li><li>Even veel</li></ul><p class="why">Methaan houdt ongeveer 25 keer meer warmte vast dan CO₂.</p></li>
       <li><p>Waarom worden bossen in de Amazone gekapt?</p><ul><li>Voor landbouw, weiden en soja als veevoer.</li><li>Voor nieuwe natuurparken.</li><li>Voor skipistes.</li><li>Om CO₂ op te nemen.</li></ul><p class="why">Bossen worden gekapt voor landbouw, weiden en soja als veevoer.</p></li>
       <li><p>Wat doen bomen met CO₂?</p><ul><li>Ze nemen CO₂ op.</li><li>Ze stoten CO₂ uit.</li><li>Ze zetten CO₂ om in methaan.</li><li>Niets.</li></ul><p class="why">Bomen nemen CO₂ op, daarom is ontbossing slecht voor het klimaat.</p></li>
+      <li><p>In welk werelddeel ligt Brazilië?</p><ul><li>Zuid-Amerika</li><li>Noord-Amerika</li><li>Afrika</li><li>Oceanië</li></ul><p class="why">Brazilië ligt in Zuid-Amerika, net als Peru.</p></li>
+      <li><p>In welk werelddeel ligt Egypte?</p><ul><li>Afrika</li><li>Europa</li><li>Oceanië</li><li>Zuid-Amerika</li></ul><p class="why">Egypte ligt in het noordoosten van Afrika.</p></li>
+      <li><p>In welk werelddeel ligt Japan?</p><ul><li>Azië</li><li>Oceanië</li><li>Europa</li><li>Noord-Amerika</li></ul><p class="why">Japan ligt in Azië, net als China en India.</p></li>
+      <li><p>Europa en Azië zijn ...</p><ul><li>Twee werelddelen op één continent</li><li>Twee continenten in één werelddeel</li><li>Eén werelddeel</li><li>Twee wereldregio's</li></ul><p class="why">Europa en Azië liggen op één stuk land, het continent Eurazië, maar het zijn twee werelddelen.</p></li>
+      <li><p>Welke bron is een geschreven bron?</p><ul><li>Een brief uit 1914</li><li>Een stenen bijl</li><li>Een schilderij</li><li>Een kruik</li></ul><p class="why">Een geschreven bron bevat tekst. Voorwerpen en beelden zijn ongeschreven bronnen.</p></li>
+      <li><p>Welke bron is een ongeschreven bron?</p><ul><li>Een stenen bijl uit de prehistorie</li><li>Een dagboek</li><li>Een krantenartikel</li><li>Een recept op papier</li></ul><p class="why">Een ongeschreven bron heeft geen tekst, zoals een voorwerp of gebouw.</p></li>
+      <li><p>Je maakt confituur, zodat het fruit lang houdbaar blijft. Wat doe je?</p><ul><li>Conserveren</li><li>Verbouwen</li><li>Veeteelt</li><li>3D-voeding maken</li></ul><p class="why">Conserveren is voedsel langer houdbaar maken.</p></li>
+      <li><p>Een kant-en-klare lasagne uit de supermarkt is ...</p><ul><li>Gemaksvoeding</li><li>3D-voeding</li><li>Veeteelt</li><li>Een gewas</li></ul><p class="why">Gemaksvoeding is voedsel dat al (bijna) klaar is.</p></li>
+      <li><p>Een printer maakt een koekje, laag per laag. Wat is dit?</p><ul><li>3D-voeding</li><li>Gemaksvoeding</li><li>Conserveren</li><li>Landbouw</li></ul><p class="why">3D-voeding wordt laag per laag door een 3D-printer gemaakt.</p></li>
+      <li><p>Een boer zaait tarwe op zijn akker. Wat is tarwe?</p><ul><li>Een gewas</li><li>Veevoer</li><li>Gemaksvoeding</li><li>Een rund</li></ul><p class="why">Een gewas is een plant die je verbouwt op een veld of akker.</p></li>
+      <li><p>Een boer houdt koeien voor vlees en melk. Hoe heet dat?</p><ul><li>Veeteelt</li><li>Landbouw met gewassen</li><li>Conserveren</li><li>Verzamelen</li></ul><p class="why">Veeteelt is dieren kweken voor vlees, melk of eieren.</p></li>
+      <li><p>Mensen trekken rond en zoeken noten, bessen en wortels. Hoe heten zij?</p><ul><li>Voedselverzamelaars</li><li>Landbouwers</li><li>Veetelers</li><li>Handelaars</li></ul><p class="why">Voedselverzamelaars leefden in de Prehistorie, voor de landbouw.</p></li>
+      <li><p>Op een kaart is 1 cm = 500 km. Peru ligt 20 cm van België. Hoe ver is dat?</p><ul><li>10.000 km</li><li>1000 km</li><li>520 km</li><li>100.000 km</li></ul><p class="why">20 × 500 km = 10.000 km.</p></li>
+      <li><p>Je bekijkt een kaart over Kerstmis in Europa. Waar lees je wat de kleuren betekenen?</p><ul><li>In de legende</li><li>In de schaal</li><li>In het register</li><li>In de titel</li></ul><p class="why">De legende verklaart de kleuren en symbolen op een kaart.</p></li>
+      <li><p>Welk woord betekent "waar een product vandaan komt"?</p><ul><li>Oorsprong</li><li>Afstand</li><li>Uitstoot</li><li>Standpunt</li></ul><p class="why">De oorsprong is de plaats waar een product vandaan komt.</p></li>
+      <li><p>Een Griekse vaas uit 500 v.C. toont Hercules. Waar plaats je hem op de tijdlijn?</p><ul><li>Oudheid</li><li>Prehistorie</li><li>Middeleeuwen</li><li>Nieuwe Tijd</li></ul><p class="why">Griekse goden en helden horen bij de Oudheid (3000 v.C. – 500).</p></li>
+      <li><p>Wat is typisch voor voeding vroeger?</p><ul><li>Zelf verbouwd en seizoensgebonden</li><li>Alles het hele jaar in de supermarkt</li><li>Veel fastfood</li><li>Voedsel van over de hele wereld</li></ul><p class="why">Vroeger at men wat er lokaal groeide, in het juiste seizoen.</p></li>
+      <li><p>De maker van een bron wil je overtuigen. Wat bekijk je dan vooral?</p><ul><li>Het doel en het standpunt</li><li>Alleen het tijdstip</li><li>Alleen de locatie</li><li>Het type papier</li></ul><p class="why">Doel en standpunt tonen of een bron subjectief is.</p></li>
     </template>
     <div id="t-run">
       <p class="meta test-head"><span id="t-pos"></span><span id="t-score"></span></p>
